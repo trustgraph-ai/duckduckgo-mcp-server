@@ -1,0 +1,31 @@
+[build-system]
+requires = ["setuptools>=61.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "ddg-mcp-server"
+version = "0.1.0"
+authors = [{name = "Nick Clyde"}]
+description = "DuckDuckGo MCP server for search and web content fetching"
+readme = "README.md"
+requires-python = ">=3.8"
+dependencies = [
+    "mcp",
+    "httpx",
+    "beautifulsoup4",
+]
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "License :: OSI Approved :: MIT License",
+    "Operating System :: OS Independent",
+]
+
+[project.urls]
+Homepage = "https://github.com/trustgraph-ai/ddg"
+Original = "https://github.com/nickclyde/duckduckgo-mcp-server"
+
+[project.scripts]
+ddg-mcp-server = "ddg_mcp_server:main"
+
+[tool.setuptools]
+py-modules = ["ddg_mcp_server"]
