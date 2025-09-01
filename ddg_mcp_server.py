@@ -237,4 +237,8 @@ async def fetch_content(url: str, ctx: Context) -> str:
     """
     return await fetcher.fetch_and_parse(url, ctx)
 
-mcp.run(transport="streamable-http")
+def main():
+    mcp.run(transport="streamable-http")
+
+if __name__ == "__main__":
+    main()

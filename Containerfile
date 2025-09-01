@@ -10,11 +10,11 @@ RUN pip install --no-cache-dir \
     beautifulsoup4
 
 # Copy the MCP server script
-COPY ddg-mcp-server.py /app/
+COPY ddg_mcp_server.py /app/
 
 # Expose the MCP server port
 EXPOSE 9870
 
 # Run the MCP server
-CMD ["python", "ddg-mcp-server.py"]
+CMD ["python", "ddg_mcp_server.py"]
 
